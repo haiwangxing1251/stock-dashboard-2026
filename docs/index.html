@@ -80,8 +80,8 @@ body {
     height: 8px; border-radius: 4px; overflow: hidden; display: flex;
     margin-top: 12px; background: #2a2d3a;
 }
-.ratio-up { background: #ef5350; width: 61.1%; }
-.ratio-down { background: #66bb6a; width: 38.9%; }
+.ratio-up { background: #ef5350; width: 44.4%; }
+.ratio-down { background: #66bb6a; width: 55.6%; }
 .ratio-label { display: flex; justify-content: space-between; font-size: 12px; color: #8b8fa3; margin-top: 6px; }
 
 /* ---- Sentiment ---- */
@@ -97,14 +97,14 @@ body {
 .sentiment-score {
     font-size: 48px;
     font-weight: 800;
-    color: #ff9800;
+    color: #8b8fa3;
     line-height: 1;
 }
 .sentiment-label {
     font-size: 16px;
     font-weight: 600;
     margin-top: 8px;
-    color: #ff9800;
+    color: #8b8fa3;
 }
 .sentiment-desc {
     font-size: 13px;
@@ -122,7 +122,7 @@ body {
 .sentiment-bar-fill {
     height: 100%;
     border-radius: 5px;
-    width: 56%;
+    width: 40%;
     background: linear-gradient(90deg, #66bb6a, #ffd54f 50%, #ef5350);
 }
 .analysis-text {
@@ -615,7 +615,7 @@ tr:hover { background: rgba(255,255,255,0.03); }
 <!-- Header -->
 <div class="header">
     <h1>A 股行情仪表盘</h1>
-    <p>数据来源: Yahoo Finance &middot; 自动更新 &middot; <span id="update-time">2026-12-22 10:17:02</span></p>
+    <p>数据来源: Yahoo Finance &middot; 自动更新 &middot; <span id="update-time">2026-12-22 17:18:50</span></p>
 </div>
 
 <!-- Market Overview -->
@@ -623,11 +623,11 @@ tr:hover { background: rgba(255,255,255,0.03); }
     <div class="card-title"><span class="icon">📈</span> 市场总览</div>
     <div class="overview-grid">
         <div class="stat-box stat-up">
-            <div class="stat-value">2770</div>
+            <div class="stat-value">2014</div>
             <div class="stat-label">上涨</div>
         </div>
         <div class="stat-box stat-down">
-            <div class="stat-value">1762</div>
+            <div class="stat-value">2518</div>
             <div class="stat-label">下跌</div>
         </div>
         <div class="stat-box stat-flat">
@@ -652,8 +652,8 @@ tr:hover { background: rgba(255,255,255,0.03); }
         <div class="ratio-down"></div>
     </div>
     <div class="ratio-label">
-        <span>上涨 61.1%</span>
-        <span>下跌 38.9%</span>
+        <span>上涨 44.4%</span>
+        <span>下跌 55.6%</span>
     </div>
 </div>
 
@@ -662,20 +662,21 @@ tr:hover { background: rgba(255,255,255,0.03); }
     <div class="card-title"><span class="icon">🧠</span> 市场情绪分析</div>
     <div class="sentiment-section">
         <div class="sentiment-gauge">
-            <div class="sentiment-score">56</div>
-            <div class="sentiment-label">中性偏多</div>
-            <div class="sentiment-desc">指数分化，整体略偏乐观</div>
+            <div class="sentiment-score">40</div>
+            <div class="sentiment-label">中性偏空</div>
+            <div class="sentiment-desc">多数指数下跌，需谨慎</div>
             <div class="sentiment-bar-bg">
                 <div class="sentiment-bar-fill"></div>
             </div>
         </div>
         <div class="analysis-text">
-📌 **市场情绪：中性偏多**（综合评分 56/100）
-   指数分化，整体略偏乐观
-📈 **领涨指数**：深证成指(+0.98%)
-🏢 **活跃板块ETF**：军工ETF(+2.84%)、新能源车ETF(+2.83%)、中证1000ETF(+1.71%)
+📌 **市场情绪：中性偏空**（综合评分 40/100）
+   多数指数下跌，需谨慎
+📉 **领跌指数**：上证指数(-0.59%)、深证成指(-1.95%)
+🔥 **强势个股**：五粮液(偏多)
+🏢 **活跃板块ETF**：军工ETF(+1.47%)、新能源车ETF(+1.04%)、证券ETF(+0.33%)
 
-💡 **操作建议**：市场方向不明，建议观望为主，轻仓操作，注意风险控制。
+💡 **操作建议**：市场偏弱，建议降低仓位，关注超跌反弹机会，严格止损。
 
 _⚠️ 以上分析仅基于技术指标，不构成投资建议。_
         </div>
@@ -690,30 +691,30 @@ _⚠️ 以上分析仅基于技术指标，不构成投资建议。_
         <div class="idx-card">
             <div style="display:flex;justify-content:space-between;align-items:center">
                 <div class="idx-name">上证指数</div>
-                <span class="trend-tag" style="color:#ef5350;background:#ef535018;border:1px solid #ef535033">上升趋势</span>
+                <span class="trend-tag" style="color:#66bb6a;background:#66bb6a18;border:1px solid #66bb6a33">下降趋势</span>
             </div>
-            <div class="idx-price" style="color:#ef5350">3625.06</div>
-            <div class="idx-change" style="color:#ef5350">+0.15%</div>
+            <div class="idx-price" style="color:#66bb6a">3603.06</div>
+            <div class="idx-change" style="color:#66bb6a">-0.59%</div>
             <div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px">
-                <div class="idx-amount">MA5 站上</div>
+                <div class="idx-amount">MA5 跌破</div>
                 <div><svg width="120" height="40" viewBox="0 0 120 40" style="display:block">
-  <polyline points="0.0,2.0 30.0,18.9 60.0,38.0 90.0,26.4 120.0,9.8" fill="none" stroke="#66bb6a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="120.0" cy="9.8" r="3" fill="#66bb6a"/>
+  <polyline points="0.0,5.6 30.0,16.0 60.0,9.7 90.0,2.0 120.0,38.0" fill="none" stroke="#66bb6a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="120.0" cy="38.0" r="3" fill="#66bb6a"/>
 </svg></div>
             </div>
         </div>
         <div class="idx-card">
             <div style="display:flex;justify-content:space-between;align-items:center">
                 <div class="idx-name">深证成指</div>
-                <span class="trend-tag" style="color:#ef5350;background:#ef535018;border:1px solid #ef535033">上升趋势</span>
+                <span class="trend-tag" style="color:#66bb6a;background:#66bb6a18;border:1px solid #66bb6a33">下降趋势</span>
             </div>
-            <div class="idx-price" style="color:#ef5350">10827.17</div>
-            <div class="idx-change" style="color:#ef5350">+0.98%</div>
+            <div class="idx-price" style="color:#66bb6a">10621.37</div>
+            <div class="idx-change" style="color:#66bb6a">-1.95%</div>
             <div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px">
-                <div class="idx-amount">MA5 站上</div>
+                <div class="idx-amount">MA5 跌破</div>
                 <div><svg width="120" height="40" viewBox="0 0 120 40" style="display:block">
-  <polyline points="0.0,21.0 30.0,9.2 60.0,6.8 90.0,38.0 120.0,2.0" fill="none" stroke="#ef5350" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="120.0" cy="2.0" r="3" fill="#ef5350"/>
+  <polyline points="0.0,6.6 30.0,5.4 60.0,20.8 90.0,2.0 120.0,38.0" fill="none" stroke="#66bb6a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="120.0" cy="38.0" r="3" fill="#66bb6a"/>
 </svg></div>
             </div>
         </div>
@@ -727,113 +728,113 @@ _⚠️ 以上分析仅基于技术指标，不构成投资建议。_
         
         <div class="tech-card">
             <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
-                <span style="font-weight:600;font-size:14px">宁德时代</span>
-                <span class="num" style="font-size:13px;font-weight:600;color:#ef5350">211.43</span>
+                <span style="font-weight:600;font-size:14px">五粮液</span>
+                <span class="num" style="font-size:13px;font-weight:600;color:#ef5350">76.36</span>
             </div>
             <div class="tech-row"><span class="tech-label">MACD</span>
-                <span class="num" style="font-size:11px;color:#4fc3f7">DIF:-5.771</span>
-                <span class="num" style="font-size:11px;color:#8b8fa3">DEA:-4.617</span>
-                <span class="num" style="font-size:11px;color:#66bb6a;font-weight:600">柱:-1.154</span>
+                <span class="num" style="font-size:11px;color:#4fc3f7">DIF:0.791</span>
+                <span class="num" style="font-size:11px;color:#8b8fa3">DEA:0.633</span>
+                <span class="num" style="font-size:11px;color:#ef5350;font-weight:600">柱:+0.158</span>
             </div>
             <div class="tech-row"><span class="tech-label">KDJ</span>
-                <span class="num" style="font-size:11px">K:63 D:54</span>
-                <span class="num" style="font-size:11px;color:#ef5350;font-weight:600">J:80(偏强)</span>
+                <span class="num" style="font-size:11px">K:45 D:48</span>
+                <span class="num" style="font-size:11px;color:#66bb6a;font-weight:600">J:39(偏弱)</span>
             </div>
             <div class="tech-row"><span class="tech-label">布林带</span>
-                <span class="num" style="font-size:11px;color:#ef5350">218.87</span>
-                <span class="num" style="font-size:11px;color:#8b8fa3">208.17</span>
-                <span class="num" style="font-size:11px;color:#66bb6a">197.47</span>
+                <span class="num" style="font-size:11px;color:#ef5350">80.06</span>
+                <span class="num" style="font-size:11px;color:#8b8fa3">75.31</span>
+                <span class="num" style="font-size:11px;color:#66bb6a">70.57</span>
             </div>
-            <div class="bb-bar"><div class="bb-bar-fill" style="width:65.2%;left:52.160000000000004%"></div>
-                <div class="bb-marker" style="left:65.2%">211.43</div></div>
-        </div>
-        <div class="tech-card">
-            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
-                <span style="font-weight:600;font-size:14px">中国平安</span>
-                <span class="num" style="font-size:13px;font-weight:600;color:#66bb6a">53.8</span>
-            </div>
-            <div class="tech-row"><span class="tech-label">MACD</span>
-                <span class="num" style="font-size:11px;color:#4fc3f7">DIF:-0.310</span>
-                <span class="num" style="font-size:11px;color:#8b8fa3">DEA:-0.248</span>
-                <span class="num" style="font-size:11px;color:#66bb6a;font-weight:600">柱:-0.062</span>
-            </div>
-            <div class="tech-row"><span class="tech-label">KDJ</span>
-                <span class="num" style="font-size:11px">K:43 D:48</span>
-                <span class="num" style="font-size:11px;color:#66bb6a;font-weight:600">J:34(偏弱)</span>
-            </div>
-            <div class="tech-row"><span class="tech-label">布林带</span>
-                <span class="num" style="font-size:11px;color:#ef5350">56.52</span>
-                <span class="num" style="font-size:11px;color:#8b8fa3">54.78</span>
-                <span class="num" style="font-size:11px;color:#66bb6a">53.04</span>
-            </div>
-            <div class="bb-bar"><div class="bb-bar-fill" style="width:21.8%;left:17.44%"></div>
-                <div class="bb-marker" style="left:21.8%">53.8</div></div>
+            <div class="bb-bar"><div class="bb-bar-fill" style="width:61.0%;left:48.800000000000004%"></div>
+                <div class="bb-marker" style="left:61.0%">76.36</div></div>
         </div>
         <div class="tech-card">
             <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
                 <span style="font-weight:600;font-size:14px">平安银行</span>
-                <span class="num" style="font-size:13px;font-weight:600;color:#66bb6a">11.7</span>
+                <span class="num" style="font-size:13px;font-weight:600;color:#ef5350">11.92</span>
             </div>
             <div class="tech-row"><span class="tech-label">MACD</span>
-                <span class="num" style="font-size:11px;color:#4fc3f7">DIF:-0.131</span>
-                <span class="num" style="font-size:11px;color:#8b8fa3">DEA:-0.105</span>
-                <span class="num" style="font-size:11px;color:#66bb6a;font-weight:600">柱:-0.026</span>
+                <span class="num" style="font-size:11px;color:#4fc3f7">DIF:-0.114</span>
+                <span class="num" style="font-size:11px;color:#8b8fa3">DEA:-0.091</span>
+                <span class="num" style="font-size:11px;color:#66bb6a;font-weight:600">柱:-0.023</span>
             </div>
             <div class="tech-row"><span class="tech-label">KDJ</span>
-                <span class="num" style="font-size:11px">K:35 D:45</span>
-                <span class="num" style="font-size:11px;color:#66bb6a;font-weight:600">J:15(超卖区)</span>
+                <span class="num" style="font-size:11px">K:51 D:50</span>
+                <span class="num" style="font-size:11px;color:#ef5350;font-weight:600">J:53(偏强)</span>
             </div>
             <div class="tech-row"><span class="tech-label">布林带</span>
-                <span class="num" style="font-size:11px;color:#ef5350">12.48</span>
-                <span class="num" style="font-size:11px;color:#8b8fa3">12.06</span>
-                <span class="num" style="font-size:11px;color:#66bb6a">11.64</span>
+                <span class="num" style="font-size:11px;color:#ef5350">12.46</span>
+                <span class="num" style="font-size:11px;color:#8b8fa3">12.07</span>
+                <span class="num" style="font-size:11px;color:#66bb6a">11.68</span>
             </div>
-            <div class="bb-bar"><div class="bb-bar-fill" style="width:7.1%;left:5.68%"></div>
-                <div class="bb-marker" style="left:7.1%">11.7</div></div>
+            <div class="bb-bar"><div class="bb-bar-fill" style="width:30.8%;left:24.64%"></div>
+                <div class="bb-marker" style="left:30.8%">11.92</div></div>
         </div>
         <div class="tech-card">
             <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
-                <span style="font-weight:600;font-size:14px">五粮液</span>
-                <span class="num" style="font-size:13px;font-weight:600;color:#66bb6a">75.11</span>
+                <span style="font-weight:600;font-size:14px">中国平安</span>
+                <span class="num" style="font-size:13px;font-weight:600;color:#ef5350">54.26</span>
             </div>
             <div class="tech-row"><span class="tech-label">MACD</span>
-                <span class="num" style="font-size:11px;color:#4fc3f7">DIF:0.691</span>
-                <span class="num" style="font-size:11px;color:#8b8fa3">DEA:0.553</span>
-                <span class="num" style="font-size:11px;color:#ef5350;font-weight:600">柱:+0.138</span>
+                <span class="num" style="font-size:11px;color:#4fc3f7">DIF:-0.274</span>
+                <span class="num" style="font-size:11px;color:#8b8fa3">DEA:-0.219</span>
+                <span class="num" style="font-size:11px;color:#66bb6a;font-weight:600">柱:-0.055</span>
             </div>
             <div class="tech-row"><span class="tech-label">KDJ</span>
-                <span class="num" style="font-size:11px">K:37 D:46</span>
-                <span class="num" style="font-size:11px;color:#66bb6a;font-weight:600">J:19(超卖区)</span>
+                <span class="num" style="font-size:11px">K:48 D:50</span>
+                <span class="num" style="font-size:11px;color:#66bb6a;font-weight:600">J:46(偏弱)</span>
             </div>
             <div class="tech-row"><span class="tech-label">布林带</span>
-                <span class="num" style="font-size:11px;color:#ef5350">79.97</span>
-                <span class="num" style="font-size:11px;color:#8b8fa3">75.25</span>
-                <span class="num" style="font-size:11px;color:#66bb6a">70.53</span>
+                <span class="num" style="font-size:11px;color:#ef5350">56.5</span>
+                <span class="num" style="font-size:11px;color:#8b8fa3">54.8</span>
+                <span class="num" style="font-size:11px;color:#66bb6a">53.1</span>
             </div>
-            <div class="bb-bar"><div class="bb-bar-fill" style="width:48.5%;left:38.800000000000004%"></div>
-                <div class="bb-marker" style="left:48.5%">75.11</div></div>
+            <div class="bb-bar"><div class="bb-bar-fill" style="width:34.1%;left:27.28%"></div>
+                <div class="bb-marker" style="left:34.1%">54.26</div></div>
         </div>
         <div class="tech-card">
             <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
                 <span style="font-weight:600;font-size:14px">招商银行</span>
-                <span class="num" style="font-size:13px;font-weight:600;color:#ef5350">42.57</span>
+                <span class="num" style="font-size:13px;font-weight:600;color:#ef5350">42.93</span>
             </div>
             <div class="tech-row"><span class="tech-label">MACD</span>
-                <span class="num" style="font-size:11px;color:#4fc3f7">DIF:-0.178</span>
-                <span class="num" style="font-size:11px;color:#8b8fa3">DEA:-0.143</span>
-                <span class="num" style="font-size:11px;color:#66bb6a;font-weight:600">柱:-0.035</span>
+                <span class="num" style="font-size:11px;color:#4fc3f7">DIF:-0.150</span>
+                <span class="num" style="font-size:11px;color:#8b8fa3">DEA:-0.120</span>
+                <span class="num" style="font-size:11px;color:#66bb6a;font-weight:600">柱:-0.030</span>
             </div>
             <div class="tech-row"><span class="tech-label">KDJ</span>
-                <span class="num" style="font-size:11px">K:53 D:51</span>
-                <span class="num" style="font-size:11px;color:#ef5350;font-weight:600">J:56(偏强)</span>
+                <span class="num" style="font-size:11px">K:62 D:54</span>
+                <span class="num" style="font-size:11px;color:#ef5350;font-weight:600">J:77(偏强)</span>
             </div>
             <div class="tech-row"><span class="tech-label">布林带</span>
-                <span class="num" style="font-size:11px;color:#ef5350">43.19</span>
-                <span class="num" style="font-size:11px;color:#8b8fa3">42.47</span>
-                <span class="num" style="font-size:11px;color:#66bb6a">41.74</span>
+                <span class="num" style="font-size:11px;color:#ef5350">43.24</span>
+                <span class="num" style="font-size:11px;color:#8b8fa3">42.48</span>
+                <span class="num" style="font-size:11px;color:#66bb6a">41.73</span>
             </div>
-            <div class="bb-bar"><div class="bb-bar-fill" style="width:57.2%;left:45.760000000000005%"></div>
-                <div class="bb-marker" style="left:57.2%">42.57</div></div>
+            <div class="bb-bar"><div class="bb-bar-fill" style="width:79.5%;left:63.6%"></div>
+                <div class="bb-marker" style="left:79.5%">42.93</div></div>
+        </div>
+        <div class="tech-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+                <span style="font-weight:600;font-size:14px">宁德时代</span>
+                <span class="num" style="font-size:13px;font-weight:600;color:#66bb6a">207.76</span>
+            </div>
+            <div class="tech-row"><span class="tech-label">MACD</span>
+                <span class="num" style="font-size:11px;color:#4fc3f7">DIF:-6.064</span>
+                <span class="num" style="font-size:11px;color:#8b8fa3">DEA:-4.851</span>
+                <span class="num" style="font-size:11px;color:#66bb6a;font-weight:600">柱:-1.213</span>
+            </div>
+            <div class="tech-row"><span class="tech-label">KDJ</span>
+                <span class="num" style="font-size:11px">K:55 D:52</span>
+                <span class="num" style="font-size:11px;color:#ef5350;font-weight:600">J:61(偏强)</span>
+            </div>
+            <div class="tech-row"><span class="tech-label">布林带</span>
+                <span class="num" style="font-size:11px;color:#ef5350">218.59</span>
+                <span class="num" style="font-size:11px;color:#8b8fa3">207.99</span>
+                <span class="num" style="font-size:11px;color:#66bb6a">197.39</span>
+            </div>
+            <div class="bb-bar"><div class="bb-bar-fill" style="width:48.9%;left:39.120000000000005%"></div>
+                <div class="bb-marker" style="left:48.9%">207.76</div></div>
         </div>
     </div>
 </div>
@@ -862,78 +863,78 @@ _⚠️ 以上分析仅基于技术指标，不构成投资建议。_
             <tbody>
                 
         <tr>
-            <td class="stock-name">宁德时代</td>
-            <td style="font-size:12px;color:#8b8fa3">300750</td>
-            <td class="num" style="color:#ef5350;font-weight:600">211.43</td>
-            <td class="num" style="color:#ef5350">+1.26%</td>
-            <td><span class="signal-badge" style="background:#e8eaed22;color:#e8eaed;border:1px solid #e8eaed44">中性</span></td>
-            <td class="num" style="font-size:12px;color:#4fc3f7">48</td>
-            <td class="num" style="font-size:12px;color:#66bb6a">-1.154</td>
-            <td class="num" style="font-size:12px;color:#8b8fa3">80</td>
-            <td class="num" style="font-size:12px">0.5</td>
+            <td class="stock-name">五粮液</td>
+            <td style="font-size:12px;color:#8b8fa3">000858</td>
+            <td class="num" style="color:#ef5350;font-weight:600">76.36</td>
+            <td class="num" style="color:#ef5350">+1.65%</td>
+            <td><span class="signal-badge" style="background:#ef535022;color:#ef5350;border:1px solid #ef535044">偏多</span></td>
+            <td class="num" style="font-size:12px;color:#4fc3f7">58</td>
+            <td class="num" style="font-size:12px;color:#ef5350">+0.158</td>
+            <td class="num" style="font-size:12px;color:#8b8fa3">39</td>
+            <td class="num" style="font-size:12px">1.4</td>
             <td><svg width="80" height="30" viewBox="0 0 80 30" style="display:block">
-  <polyline points="0.0,24.4 20.0,21.9 40.0,28.0 60.0,13.2 80.0,2.0" fill="none" stroke="#ef5350" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="0.0,2.0 20.0,12.9 40.0,9.9 60.0,28.0 80.0,6.2" fill="none" stroke="#66bb6a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="80.0" cy="6.2" r="3" fill="#66bb6a"/>
+</svg></td>
+        </tr>
+        <tr>
+            <td class="stock-name">平安银行</td>
+            <td style="font-size:12px;color:#8b8fa3">000001</td>
+            <td class="num" style="color:#ef5350;font-weight:600">11.92</td>
+            <td class="num" style="color:#ef5350">+1.27%</td>
+            <td><span class="signal-badge" style="background:#e8eaed22;color:#e8eaed;border:1px solid #e8eaed44">中性</span></td>
+            <td class="num" style="font-size:12px;color:#4fc3f7">39</td>
+            <td class="num" style="font-size:12px;color:#66bb6a">-0.023</td>
+            <td class="num" style="font-size:12px;color:#8b8fa3">53</td>
+            <td class="num" style="font-size:12px">1.1</td>
+            <td><svg width="80" height="30" viewBox="0 0 80 30" style="display:block">
+  <polyline points="0.0,10.3 20.0,18.5 40.0,28.0 60.0,19.7 80.0,2.0" fill="none" stroke="#ef5350" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="80.0" cy="2.0" r="3" fill="#ef5350"/>
 </svg></td>
         </tr>
         <tr>
             <td class="stock-name">中国平安</td>
             <td style="font-size:12px;color:#8b8fa3">601318</td>
-            <td class="num" style="color:#66bb6a;font-weight:600">53.8</td>
-            <td class="num" style="color:#66bb6a">-0.02%</td>
+            <td class="num" style="color:#ef5350;font-weight:600">54.26</td>
+            <td class="num" style="color:#ef5350">+0.84%</td>
             <td><span class="signal-badge" style="background:#e8eaed22;color:#e8eaed;border:1px solid #e8eaed44">中性</span></td>
-            <td class="num" style="font-size:12px;color:#4fc3f7">29</td>
-            <td class="num" style="font-size:12px;color:#66bb6a">-0.062</td>
-            <td class="num" style="font-size:12px;color:#8b8fa3">34</td>
-            <td class="num" style="font-size:12px">0.1</td>
+            <td class="num" style="font-size:12px;color:#4fc3f7">36</td>
+            <td class="num" style="font-size:12px;color:#66bb6a">-0.055</td>
+            <td class="num" style="font-size:12px;color:#8b8fa3">46</td>
+            <td class="num" style="font-size:12px">0.9</td>
             <td><svg width="80" height="30" viewBox="0 0 80 30" style="display:block">
-  <polyline points="0.0,28.0 20.0,25.3 40.0,10.0 60.0,2.0 80.0,2.7" fill="none" stroke="#ef5350" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="80.0" cy="2.7" r="3" fill="#ef5350"/>
-</svg></td>
-        </tr>
-        <tr>
-            <td class="stock-name">平安银行</td>
-            <td style="font-size:12px;color:#8b8fa3">000001</td>
-            <td class="num" style="color:#66bb6a;font-weight:600">11.7</td>
-            <td class="num" style="color:#66bb6a">-0.59%</td>
-            <td><span class="signal-badge" style="background:#e8eaed22;color:#e8eaed;border:1px solid #e8eaed44">中性</span></td>
-            <td class="num" style="font-size:12px;color:#4fc3f7">24</td>
-            <td class="num" style="font-size:12px;color:#66bb6a">-0.026</td>
-            <td class="num" style="font-size:12px;color:#66bb6a">15</td>
-            <td class="num" style="font-size:12px">0.3</td>
-            <td><svg width="80" height="30" viewBox="0 0 80 30" style="display:block">
-  <polyline points="0.0,2.0 20.0,14.1 40.0,28.0 60.0,15.9 80.0,28.0" fill="none" stroke="#66bb6a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="80.0" cy="28.0" r="3" fill="#66bb6a"/>
-</svg></td>
-        </tr>
-        <tr>
-            <td class="stock-name">五粮液</td>
-            <td style="font-size:12px;color:#8b8fa3">000858</td>
-            <td class="num" style="color:#66bb6a;font-weight:600">75.11</td>
-            <td class="num" style="color:#66bb6a">-0.01%</td>
-            <td><span class="signal-badge" style="background:#e8eaed22;color:#e8eaed;border:1px solid #e8eaed44">中性</span></td>
-            <td class="num" style="font-size:12px;color:#4fc3f7">54</td>
-            <td class="num" style="font-size:12px;color:#ef5350">+0.138</td>
-            <td class="num" style="font-size:12px;color:#66bb6a">19</td>
-            <td class="num" style="font-size:12px">0.3</td>
-            <td><svg width="80" height="30" viewBox="0 0 80 30" style="display:block">
-  <polyline points="0.0,2.0 20.0,12.8 40.0,9.9 60.0,27.8 80.0,28.0" fill="none" stroke="#66bb6a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="80.0" cy="28.0" r="3" fill="#66bb6a"/>
+  <polyline points="0.0,28.0 20.0,26.8 40.0,19.6 60.0,15.9 80.0,2.0" fill="none" stroke="#ef5350" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="80.0" cy="2.0" r="3" fill="#ef5350"/>
 </svg></td>
         </tr>
         <tr>
             <td class="stock-name">招商银行</td>
             <td style="font-size:12px;color:#8b8fa3">600036</td>
-            <td class="num" style="color:#ef5350;font-weight:600">42.57</td>
-            <td class="num" style="color:#ef5350">+0.12%</td>
+            <td class="num" style="color:#ef5350;font-weight:600">42.93</td>
+            <td class="num" style="color:#ef5350">+0.96%</td>
             <td><span class="signal-badge" style="background:#e8eaed22;color:#e8eaed;border:1px solid #e8eaed44">中性</span></td>
-            <td class="num" style="font-size:12px;color:#4fc3f7">59</td>
-            <td class="num" style="font-size:12px;color:#66bb6a">-0.035</td>
-            <td class="num" style="font-size:12px;color:#8b8fa3">56</td>
-            <td class="num" style="font-size:12px">0.2</td>
+            <td class="num" style="font-size:12px;color:#4fc3f7">64</td>
+            <td class="num" style="font-size:12px;color:#66bb6a">-0.030</td>
+            <td class="num" style="font-size:12px;color:#8b8fa3">77</td>
+            <td class="num" style="font-size:12px">1.0</td>
             <td><svg width="80" height="30" viewBox="0 0 80 30" style="display:block">
-  <polyline points="0.0,28.0 20.0,23.0 40.0,2.0 60.0,12.1 80.0,10.1" fill="none" stroke="#ef5350" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="80.0" cy="10.1" r="3" fill="#ef5350"/>
+  <polyline points="0.0,28.0 20.0,23.9 40.0,6.8 60.0,15.0 80.0,2.0" fill="none" stroke="#ef5350" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="80.0" cy="2.0" r="3" fill="#ef5350"/>
+</svg></td>
+        </tr>
+        <tr>
+            <td class="stock-name">宁德时代</td>
+            <td style="font-size:12px;color:#8b8fa3">300750</td>
+            <td class="num" style="color:#66bb6a;font-weight:600">207.76</td>
+            <td class="num" style="color:#66bb6a">-0.50%</td>
+            <td><span class="signal-badge" style="background:#e8eaed22;color:#e8eaed;border:1px solid #e8eaed44">中性</span></td>
+            <td class="num" style="font-size:12px;color:#4fc3f7">42</td>
+            <td class="num" style="font-size:12px;color:#66bb6a">-1.213</td>
+            <td class="num" style="font-size:12px;color:#8b8fa3">61</td>
+            <td class="num" style="font-size:12px">1.2</td>
+            <td><svg width="80" height="30" viewBox="0 0 80 30" style="display:block">
+  <polyline points="0.0,21.6 20.0,17.4 40.0,28.0 60.0,2.0 80.0,9.7" fill="none" stroke="#ef5350" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="80.0" cy="9.7" r="3" fill="#ef5350"/>
 </svg></td>
         </tr>
             </tbody>
@@ -956,78 +957,78 @@ _⚠️ 以上分析仅基于技术指标，不构成投资建议。_
                 
         <tr>
             <td class="sector-name">军工ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">行业ETF</span></td>
-            <td class="num" style="color:#ef5350;font-weight:600;width:80px">+2.84%</td>
-            <td style="width:200px"><div class="bar-container"><div style="width:100.0%;background:#ef5350;border-radius:4px;" class="bar-fill"></div></div></td>
+            <td class="num" style="color:#ef5350;font-weight:600;width:80px">+1.47%</td>
+            <td style="width:200px"><div class="bar-container"><div style="width:30.68893528183716%;background:#ef5350;border-radius:4px;" class="bar-fill"></div></div></td>
         </tr>
         <tr>
             <td class="sector-name">新能源车ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">行业ETF</span></td>
-            <td class="num" style="color:#ef5350;font-weight:600;width:80px">+2.83%</td>
-            <td style="width:200px"><div class="bar-container"><div style="width:99.64788732394368%;background:#ef5350;border-radius:4px;" class="bar-fill"></div></div></td>
-        </tr>
-        <tr>
-            <td class="sector-name">中证1000ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">指数ETF</span></td>
-            <td class="num" style="color:#ef5350;font-weight:600;width:80px">+1.71%</td>
-            <td style="width:200px"><div class="bar-container"><div style="width:60.2112676056338%;background:#ef5350;border-radius:4px;" class="bar-fill"></div></div></td>
-        </tr>
-        <tr>
-            <td class="sector-name">中证500ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">指数ETF</span></td>
-            <td class="num" style="color:#ef5350;font-weight:600;width:80px">+1.36%</td>
-            <td style="width:200px"><div class="bar-container"><div style="width:47.88732394366198%;background:#ef5350;border-radius:4px;" class="bar-fill"></div></div></td>
-        </tr>
-        <tr>
-            <td class="sector-name">创业板ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">指数ETF</span></td>
-            <td class="num" style="color:#ef5350;font-weight:600;width:80px">+1.11%</td>
-            <td style="width:200px"><div class="bar-container"><div style="width:39.08450704225353%;background:#ef5350;border-radius:4px;" class="bar-fill"></div></div></td>
-        </tr>
-        <tr>
-            <td class="sector-name">创新药ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">行业ETF</span></td>
-            <td class="num" style="color:#ef5350;font-weight:600;width:80px">+0.88%</td>
-            <td style="width:200px"><div class="bar-container"><div style="width:30.98591549295775%;background:#ef5350;border-radius:4px;" class="bar-fill"></div></div></td>
+            <td class="num" style="color:#ef5350;font-weight:600;width:80px">+1.04%</td>
+            <td style="width:200px"><div class="bar-container"><div style="width:21.711899791231733%;background:#ef5350;border-radius:4px;" class="bar-fill"></div></div></td>
         </tr>
         <tr>
             <td class="sector-name">证券ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">行业ETF</span></td>
-            <td class="num" style="color:#ef5350;font-weight:600;width:80px">+0.75%</td>
-            <td style="width:200px"><div class="bar-container"><div style="width:26.408450704225356%;background:#ef5350;border-radius:4px;" class="bar-fill"></div></div></td>
-        </tr>
-        <tr>
-            <td class="sector-name">深证100ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">指数ETF</span></td>
-            <td class="num" style="color:#ef5350;font-weight:600;width:80px">+0.42%</td>
-            <td style="width:200px"><div class="bar-container"><div style="width:14.788732394366196%;background:#ef5350;border-radius:4px;" class="bar-fill"></div></div></td>
+            <td class="num" style="color:#ef5350;font-weight:600;width:80px">+0.33%</td>
+            <td style="width:200px"><div class="bar-container"><div style="width:6.8893528183716075%;background:#ef5350;border-radius:4px;" class="bar-fill"></div></div></td>
         </tr>
         <tr>
             <td class="sector-name">医药ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">行业ETF</span></td>
+            <td class="num" style="color:#ef5350;font-weight:600;width:80px">+0.21%</td>
+            <td style="width:200px"><div class="bar-container"><div style="width:4.384133611691023%;background:#ef5350;border-radius:4px;" class="bar-fill"></div></div></td>
+        </tr>
+        <tr>
+            <td class="sector-name">中证500ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">指数ETF</span></td>
+            <td class="num" style="color:#ef5350;font-weight:600;width:80px">+0.08%</td>
+            <td style="width:200px"><div class="bar-container"><div style="width:1.6701461377870566%;background:#ef5350;border-radius:4px;" class="bar-fill"></div></div></td>
+        </tr>
+        <tr>
+            <td class="sector-name">中证1000ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">指数ETF</span></td>
             <td class="num" style="color:#66bb6a;font-weight:600;width:80px">-0.05%</td>
-            <td style="width:200px"><div class="bar-container"><div style="width:1.7605633802816902%;background:#66bb6a;border-radius:4px;" class="bar-fill"></div></div></td>
-        </tr>
-        <tr>
-            <td class="sector-name">沪深300ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">指数ETF</span></td>
-            <td class="num" style="color:#66bb6a;font-weight:600;width:80px">-0.08%</td>
-            <td style="width:200px"><div class="bar-container"><div style="width:2.8169014084507045%;background:#66bb6a;border-radius:4px;" class="bar-fill"></div></div></td>
-        </tr>
-        <tr>
-            <td class="sector-name">沪深300ETF(华)<span style="font-size:10px;color:#8b8fa3;margin-left:4px">指数ETF</span></td>
-            <td class="num" style="color:#66bb6a;font-weight:600;width:80px">-0.09%</td>
-            <td style="width:200px"><div class="bar-container"><div style="width:3.169014084507042%;background:#66bb6a;border-radius:4px;" class="bar-fill"></div></div></td>
+            <td style="width:200px"><div class="bar-container"><div style="width:1.0438413361169103%;background:#66bb6a;border-radius:4px;" class="bar-fill"></div></div></td>
         </tr>
         <tr>
             <td class="sector-name">上证50ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">指数ETF</span></td>
-            <td class="num" style="color:#66bb6a;font-weight:600;width:80px">-0.54%</td>
-            <td style="width:200px"><div class="bar-container"><div style="width:19.014084507042256%;background:#66bb6a;border-radius:4px;" class="bar-fill"></div></div></td>
+            <td class="num" style="color:#66bb6a;font-weight:600;width:80px">-0.64%</td>
+            <td style="width:200px"><div class="bar-container"><div style="width:13.361169102296452%;background:#66bb6a;border-radius:4px;" class="bar-fill"></div></div></td>
+        </tr>
+        <tr>
+            <td class="sector-name">沪深300ETF(华)<span style="font-size:10px;color:#8b8fa3;margin-left:4px">指数ETF</span></td>
+            <td class="num" style="color:#66bb6a;font-weight:600;width:80px">-0.89%</td>
+            <td style="width:200px"><div class="bar-container"><div style="width:18.580375782881003%;background:#66bb6a;border-radius:4px;" class="bar-fill"></div></div></td>
+        </tr>
+        <tr>
+            <td class="sector-name">沪深300ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">指数ETF</span></td>
+            <td class="num" style="color:#66bb6a;font-weight:600;width:80px">-0.92%</td>
+            <td style="width:200px"><div class="bar-container"><div style="width:19.20668058455115%;background:#66bb6a;border-radius:4px;" class="bar-fill"></div></div></td>
         </tr>
         <tr>
             <td class="sector-name">黄金ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">商品ETF</span></td>
-            <td class="num" style="color:#66bb6a;font-weight:600;width:80px">-1.05%</td>
-            <td style="width:200px"><div class="bar-container"><div style="width:36.971830985915496%;background:#66bb6a;border-radius:4px;" class="bar-fill"></div></div></td>
+            <td class="num" style="color:#66bb6a;font-weight:600;width:80px">-1.51%</td>
+            <td style="width:200px"><div class="bar-container"><div style="width:31.524008350730686%;background:#66bb6a;border-radius:4px;" class="bar-fill"></div></div></td>
         </tr>
         <tr>
-            <td class="sector-name">半导体ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">行业ETF</span></td>
-            <td class="num" style="color:#66bb6a;font-weight:600;width:80px">-1.07%</td>
-            <td style="width:200px"><div class="bar-container"><div style="width:37.676056338028175%;background:#66bb6a;border-radius:4px;" class="bar-fill"></div></div></td>
+            <td class="sector-name">深证100ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">指数ETF</span></td>
+            <td class="num" style="color:#66bb6a;font-weight:600;width:80px">-1.78%</td>
+            <td style="width:200px"><div class="bar-container"><div style="width:37.160751565762006%;background:#66bb6a;border-radius:4px;" class="bar-fill"></div></div></td>
+        </tr>
+        <tr>
+            <td class="sector-name">创业板ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">指数ETF</span></td>
+            <td class="num" style="color:#66bb6a;font-weight:600;width:80px">-2.33%</td>
+            <td style="width:200px"><div class="bar-container"><div style="width:48.643006263048015%;background:#66bb6a;border-radius:4px;" class="bar-fill"></div></div></td>
+        </tr>
+        <tr>
+            <td class="sector-name">创新药ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">行业ETF</span></td>
+            <td class="num" style="color:#66bb6a;font-weight:600;width:80px">-3.08%</td>
+            <td style="width:200px"><div class="bar-container"><div style="width:64.30062630480167%;background:#66bb6a;border-radius:4px;" class="bar-fill"></div></div></td>
         </tr>
         <tr>
             <td class="sector-name">科创50ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">指数ETF</span></td>
-            <td class="num" style="color:#66bb6a;font-weight:600;width:80px">-1.39%</td>
-            <td style="width:200px"><div class="bar-container"><div style="width:48.943661971830984%;background:#66bb6a;border-radius:4px;" class="bar-fill"></div></div></td>
+            <td class="num" style="color:#66bb6a;font-weight:600;width:80px">-4.63%</td>
+            <td style="width:200px"><div class="bar-container"><div style="width:96.65970772442589%;background:#66bb6a;border-radius:4px;" class="bar-fill"></div></div></td>
+        </tr>
+        <tr>
+            <td class="sector-name">半导体ETF<span style="font-size:10px;color:#8b8fa3;margin-left:4px">行业ETF</span></td>
+            <td class="num" style="color:#66bb6a;font-weight:600;width:80px">-4.79%</td>
+            <td style="width:200px"><div class="bar-container"><div style="width:100.0%;background:#66bb6a;border-radius:4px;" class="bar-fill"></div></div></td>
         </tr>
             </tbody>
         </table>
@@ -1125,7 +1126,7 @@ _⚠️ 以上分析仅基于技术指标，不构成投资建议。_
 
 <div class="footer">
     <p>由 GitHub Actions 自动生成 &middot; WorkBuddy AI</p>
-    <p data-utc="2026-12-22T02:17:02Z"></p>
+    <p data-utc="2026-12-22T09:18:50Z"></p>
 </div>
 
 </div>
